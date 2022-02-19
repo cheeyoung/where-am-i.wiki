@@ -34,3 +34,31 @@ CMake Error at Utilities/cmcurl/CMakeLists.txt:562 (message):
 
 -- Configuring incomplete, errors occurred!
 ```
+```
+# yum install openssl-devel
+.
+.
+.
+# ./bootstrap
+.
+.
+.
+CMake has bootstrapped.  Now run gmake.
+# make
+.
+.
+.
+[ 46%] Building C object Utilities/cmlibarchive/libarchive/CMakeFiles/cmlibarchive.dir/archive_write_add_filter_uuencode.c.o
+/root/cmake-3.22.2/Utilities/cmlibarchive/libarchive/archive_write_add_filter_uuencode.c: In function 'archive_filter_uuencode_write':
+/root/cmake-3.22.2/Utilities/cmlibarchive/libarchive/archive_write_add_filter_uuencode.c:294:1: internal compiler error: Segmentation fault
+ }
+ ^
+Please submit a full bug report,
+with preprocessed source if appropriate.
+See <http://bugzilla.redhat.com/bugzilla> for instructions.
+The bug is not reproducible, so it is likely a hardware or OS problem.
+make[2]: *** [Utilities/cmlibarchive/libarchive/CMakeFiles/cmlibarchive.dir/archive_write_add_filter_uuencode.c.o] Error 1
+make[1]: *** [Utilities/cmlibarchive/libarchive/CMakeFiles/cmlibarchive.dir/all] Error 2
+make: *** [all] Error 2
+# 
+```
