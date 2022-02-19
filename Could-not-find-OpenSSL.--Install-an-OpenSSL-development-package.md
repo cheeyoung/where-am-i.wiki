@@ -60,5 +60,11 @@ The bug is not reproducible, so it is likely a hardware or OS problem.
 make[2]: *** [Utilities/cmlibarchive/libarchive/CMakeFiles/cmlibarchive.dir/archive_write_add_filter_uuencode.c.o] Error 1
 make[1]: *** [Utilities/cmlibarchive/libarchive/CMakeFiles/cmlibarchive.dir/all] Error 2
 make: *** [all] Error 2
+# yum install centos-release-scl-rh
+# yum install devtoolset-7-gcc
+# /usr/local/bin/cmake -version
+cmake version 3.22.2
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
 # 
 ```
