@@ -2,7 +2,10 @@ Please, see following IBM Document 157247.
 [How to get the MD5 and SHA1 checksum for a file: md5sum, digest, csum, certUtil (sha1sum)](https://www.ibm.com/support/pages/how-get-md5-and-sha1-checksum-file-md5sum-digest-csum-certutil-sha1sum) or [Old Link for the same document, checked at 14:32 on 02 March 2017](http://www-01.ibm.com/support/docview.wss?uid=swg21496703)
 
 ### AIX
-``/usr/bin/csum``
+``
+/usr/bin/csum
+/usr/bin/sum
+```
 ```
 $ csum -h SHA1 p24006111_112040_AIX64-5L.zip
 453d6d2da50663b85f7859638a50b3c7b147a6ff  p24006111_112040_AIX64-5L.zip
