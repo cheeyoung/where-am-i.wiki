@@ -1,0 +1,13 @@
+Useful information frequently collected with Unix System calls
+* Process ID, Child process ID, and (User) Thread ID where system calls were made.
+* Timestamp or Elapsed time to determine time taken for a system call or between system calls, in a highest resolution (microsecond) as possible.
+* Environment variables and Command-line argument that the process started with.
+* Output file to which trace is recorded.
+
+Command-line options and examples:
+|Command (OS)|Command-line Example|Options|
+|-|-|-|
+|truss (IBM AIX 5L)|For a running process:<br/><br/>$ truss -o [output file] -dealf -p [OS PID]<br/><br/>For a program to be started:<br/><br/>$ truss -o [output file] -dealf [command-line]|-o : output file<br/>-d : print timestamp<br/>-e : print environment variables of the process<br/>-a : print argument of the process<br/>-l : print thread ID<br/>-f : follow all children created by fork system call (for more info. please, check manual page of the OS, man truss)<br/>-p : process ID of the process to trace|
+|truss (Oracle/Sun Solaris)|same as above|same as truss of IBM AIX 5L but followings:<br/>-d : print relative timestamp (from beginning of the trace) in format second.fraction, for example, 197.2280 (=197.2280 seconds)<br/>-l : print LWP ID, for example, 5728/1 (process 5728, LWP 1)<br/>-f : follow all children created by fork or vfork call (for more info. please, check manual page of the OS, man truss)|
+|tusc (HP/UX)|For a running process:<br/><br/>$ tusc -o [output file] -eanfulp -T "hires" [OS PID]<br/><br/>For a program to be started:<br/><br/>$ tusc -o [output file] -eanfulp -T "hires" [command-line]|-o : output file<br/>-e : print environment variables of the process<br/>-a : print arguments of the process<br/>-n : print process name<br/>-f : follow forks (fork call and child process, for more info. please, check manual page of the command, man tusc)<br/>-u : print User Thread ID<br/>-l : print LWP ID<br/>-T "hires" : print the time of the day in second.millisecond format<br/>-T "%Y-%m-%d %H:%M:%S" : print timestamp, for example "2013-01-18 11:45:29"<br/>-p : print process ID|
+|strace (Linux)|For a running process:<br/><br/>$ strace -o [output file] -rttTf -p [OS PID]<br/><br/>For a program to be started:<br/><br/>$ strace -o [output file] -rttTf [command-line]|-o : output file<br/>-r : relative timestamp from beginning of successive system calls<br/>-tt : print time with microseconds<br/>-T : print spent time in system calls<br/>-f : trace child process created by fork system call (for more info., please, check manual page of the OS, man strace)|
