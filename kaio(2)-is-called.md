@@ -1,4 +1,4 @@
-http://www.sun.com/blueprints/0101/SunOracle.pdf
+http://www.sun.com/blueprints/0101/SunOracle.pdf  
 ...
 
 An AIO problem has often been perceived when truss is used to observe Oracle I/O
