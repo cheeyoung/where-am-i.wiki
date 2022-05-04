@@ -18,7 +18,7 @@ alert_....log
  16677  Incident details in: /.../diag/rdbms/.../incident/incdir_128113/..._smon_4160_i128113.trc
 ...
 ```
-Process 15962(J002) received OS signal SIGBUS during call of function __intel_new_memcpy(). this means that the process was calling memcpy() library function provided by the OS as memcpy() is used in the Oracle code to copy data between memories.  
+Process 15962(J002) received OS signal SIGBUS during call to function __intel_new_memcpy(). this means that the process was calling memcpy() library function provided by the OS as memcpy() is used in the Oracle code to copy data between memories.  
 The call stack recorded in the incident dump file is as follows:
 ```
 __intel_new_memcpy() <- _intel_fast_memcpy.J() <- kcbzswcu() <- kcbgcur() <- ...
