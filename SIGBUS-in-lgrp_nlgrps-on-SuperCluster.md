@@ -1,7 +1,7 @@
 ### Problem Description
 A parallel slave process(p0ss) received OS signal SIGBUS at lgrp_nlgrps()+12
 ```
-alert_LGDMW1P4.log
+alert_....log
 ...
 186983  Wed Jul 22 21:13:35 2020
 186984  Exception [type: SIGBUS, Invalid address alignment] [ADDR:0x37] [PC:0xFFFFFFFF78C02044, lgrp_nlgrps()+12] [flags: 0x0, count: 1]
@@ -17,7 +17,7 @@ then created an incident dump file (incident 5616230, ..._p0ss_5167_i5615230.trc
 ### Environment
 ```
 Database Server : Oracle Database RAC on SuperCluster
-Oracle Database 12.1.0.2
+Oracle Database 12.1.0.2 (SuperCluster)
 Oracle Solaris SPARC (SuperCluster)
 ```
 
@@ -103,7 +103,7 @@ it looks that an invalid argument(parameter) was given to lgrp_nlgrps() function
 
 For example, in following incident dump, value 0xFFFFFFFFFFFFFFFF was given to lgrp_nlgrps() function,
 ```
-LGDMW1P4_p0ss_5167_i5615230.trc
+..._p0ss_5167_i5615230.trc
 ...
     90  [TOC00005]
     91  ----- Call Stack Trace -----
@@ -125,7 +125,7 @@ LGDMW1P4_p0ss_5167_i5615230.trc
 ```
 it looks that, the value (0xFFFFFFFFFFFFFFFF) was from register i0 and i1 and these cause the OS signal:
 ```
-LGDMW1P4_p0ss_5167_i5615230.trc
+..._p0ss_5167_i5615230.trc
 ...
     42  Exception [type: SIGBUS, Invalid address alignment] [ADDR:0x37] [PC:0xFFFFFFFF78C02044, lgrp_nlgrps()+12] [flags: 0x0, count: 1]
     43  Registers:
