@@ -7,7 +7,20 @@
 $ stty cols 255
 $ /usr/bin/ps -e -o tty,pid,ppid,thcount,vsz,etime,time,user,ruser,args
 ```
+```
+...
+      TIME
+           (all flags) The total runtime for the process. The time is displayed in the
+           format of mm:ss or mmmm:ss if the runtime reaches 100 minutes, which is
+           different from the displayed format if you use the -o time flag.
+...
+             time
+                  Indicates the cumulative CPU time since the process started. The time
+                  is displayed in the following format:
 
+                  [ dd-] hh:mm:ss
+...
+```
 ### Linux
 ```
 $ /usr/bin/ps -e -o tty,pid,ppid,nlwp,psr,class,pri,stat,sz,vsz,start_time,etime,cputime,args --cols 255``
