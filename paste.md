@@ -1,3 +1,6 @@
+```
+-d "|"
+```
 ### 
 [paste 1p](https://www.mankier.com/1p/paste)  
 [paste 1](https://www.mankier.com/1/paste)  
