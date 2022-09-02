@@ -5,4 +5,4 @@
 |8|(16 * d) + p|
   
 ### 
-[sd](https://www.mankier.com/4/sd)
+[sd](https://www.mankier.com/4/sd), [hd](https://www.mankier.com/4/hd)  
