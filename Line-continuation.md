@@ -1,0 +1,4 @@
+|||
+|-|-|
+|Caret(^)|Batch file|
+|backslash(\)||
